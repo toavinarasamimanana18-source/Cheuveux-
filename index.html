@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="mg">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="index.css">
+<title>Elite Barbershop</title>
+</head>
+<body>
+    </body>
+    </html>
+<header>
+    <h1>Elite Barbershop</h1>
+    <nav>
+        <a href="#accueil">Fandraisana</a>
+        <a href="#apropos">Momba anay</a>
+        <a href="#services">Serivisy</a>
+        <a href="#tarif">Tarif</a>
+        <a href="#galerie">Sary</a>
+        <a href="#contact">Fifandraisana</a>
+        
+    </nav>
+</header>
+<section class="hero" id="accueil">
+    <div class="hero-text">
+
+        <h2 class="btn"> Fomba fandraisanay sy fanatsarana avy aminareo</h2>
+        <p>Fanapahana volo sy fanamboarana volombava manaraka modely no ato aminay ka manasa anao izay mba androso sy mba miteny rehefa misy tsy mety</p>
+    </div>
+</section>
+<section id="apropos">
+    <div class="hero-text">
+    <h2 class="btn">Momba anay</h2>
+    <p>
+        Elite Barbershop dia salon ho an'ny lehilahy manolotra serivisy 
+        manara-penitra sy maoderina. Ny tanjonay dia hanome fahafaham-po 
+        sy fahatokisana ho an'ny mpanjifa tsirairay.
+    </p>
+</div>
+</section>
+
+<section id="services" class="anim">
+    <h2 class="btn">Serivisinay</h2>
+    <div class="service-container">
+        <div class="card">
+            <h3>Fanapahana volo</h3>
+            <p>Volo maoderina</p>S
+            <p><strong>10 000 Ar</strong></p>
+        </div>
+
+        <div class="card">
+            <h3>Fanamboarana volombava</h3>
+            <p>Fanitsiana sy fikarakarana</p>
+            <p><strong>5 000 Ar</strong></p>
+        </div>
+
+        <div class="card">
+            <h3>Pack feno</h3>
+            <p>Volo + Volombava</p>
+            <p><strong>13 000 Ar</strong></p>
+
+    </div>
+</div>
+</section>
+
+<section id="tarif">
+    <h2 class="btn">Tabilao Saram-panompoana</h2>
+    <table class="bts">
+        <thead>
+            <tr>
+                <th>Serivisy</th>
+                <th>Famaritana</th>
+                <th>Vidiny</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Fanapahana volo</td>
+                <td>Volo maoderina</td>
+                <td>10 000 Ar</td>
+            </tr>
+            <tr>
+                <td>Fanamboarana volombava</td>
+                <td>Fanitsiana</td>
+                <td>5 000 Ar</td>
+            </tr>
+            <tr>
+                <td>Pack feno</td>
+                <td>Volo + Volombava</td>
+                <td>13 000 Ar</td>
+            </tr>
+        </tbody>
+    </table>
+</section>
+
+<section id="galerie">
+    <h2 class="btn">Sarin'ny asa</h2>
+    <div class="gallery">
+        <img src="FB_IMG_17406740435337756.jpg">
+        <img src="FB_IMG_17407167708481597.jpg">
+        <img src="FB_IMG_17407254646284357.jpg">
+        <img src="FB_IMG_17411976903144343.jpg">
+        <img src="FB_IMG_17406740253928827.jpg">
+        <img src="FB_IMG_17407168371247958.jpg">
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Fakana-fotoana</h2>
+    <form>
+        <input type="text" placeholder="Anarana feno" required>
+        <input type="tel" placeholder="Laharana finday" required>
+        <select required>
+            <option value="">Safidio ny serivisy</option>
+            <option>Fanapahana volo</option>
+            <option>Fanamboarana volombava</option>
+            <option>Pack feno</option>
+        </select>
+        <input type="date" required>
+        <button type="submit">Alefa</button>
+    </form>
+<style>
+.tabr{
+    color: black;
+}
+</style>
+<div class="tabr">
+    <p>Telefaona: 0389566734/0386765048</p>
+    <p>Adiresy: Antananarivo 101</p>
+</div>
+</section>
+<style>
+    
+    
+    .cv{
+        max-width:900px;
+        margin:40px auto;
+        background:#fff;
+        display:flex;
+        box-shadow:0 0 25px rgba(0,0,0,0.4);
+    }
+
+    /* LEFT SIDE */
+    .left{
+        width:35%;
+        background:#111;
+        color:white;
+        padding:30px 20px;
+        text-align:center;
+    }
+
+    .left img{
+        width:150px;
+        height:150px;
+        border-radius:50%;
+        object-fit:cover;
+        border:4px solid gold;
+        margin-bottom:15px;
+    }
+
+    .left h1{
+        margin:10px 0 5px;
+        font-size:22px;
+        color:gold;
+    }
+
+    .left p{
+        font-size:14px;
+        margin:5px 0;
+    }
+
+    .left h3{
+        margin-top:25px;
+        border-bottom:1px solid gold;
+        padding-bottom:5px;
+        color:gold;
+    }
+    .right{
+        width:65%;
+        padding:30px;
+    }
+
+    .section{
+        margin-bottom:25px;
+    }
+
+    .section h2{
+        color:#111;
+        border-left:5px solid gold;
+        padding-left:10px;
+        margin-bottom:10px;
+    }
+
+    ul{
+        padding-left:20px;
+    }
+
+    li{
+        margin-bottom:8px;
+    }
+    @media print{
+        body{
+            background:white;
+        }
+        .cv{
+            box-shadow:none;
+            margin:0;
+        }
+    }
+
+</style>
+</head>
+
+<body>
+
+<div class="cv">
+    
+    <div class  ="left">
+        <img src="SARY.jpg" alt="Profile">
+        <h1>MIHAJANIRINA Fitiavana Tojosoa  </h1>
+        <p>Developpeur</p>
+
+        <h3>Contact</h3>
+        <p>📞 0389566734</p>
+        <p>📧Mihfitiavana11@gmail.com</p>
+        <p>📍 Antananarivo</p>
+
+        <h3>Experience</h3>
+        <p>✔informatique bureautique</p>
+        <p>✔html et css</p>
+        <p>✔Photoshop</p>
+        <h3>langue</h3>
+        <p>✔Malagasy:courament</p>
+        <p>✔Francais:moyenne</p>
+        <p>✔Anglais:moyenne</p>
+        
+    </div>
+            <div class="left">
+                <img src="FLAVIEN.jpg"alt="Profile">
+                <h1>RAKOTOARISON Jean Flavien</h1>
+                <p>Developpeur</p>
+        
+                <h3>Contact</h3>
+                <p>📞0335823857</p>
+                <p>📧 Flavioarison@gmail.com</p>
+                <p>📍Ambomanambola Antananarivo</p>
+
+                <h3>Experience</h3>
+                <p>✔Informatique bureautique</p>
+                <p>✔Hml et CSS</p>
+                <P>✔Bases de données</P>
+
+                <h3>Langue</h3>
+                <p>✔Malagasy:Courament</p>
+                <p>✔Français:lu,écrit,parlé</p>
+                <p>✔ Anglais:moyenne</p>
+
+            </div>
+            <div class="left">
+                <img src="kanté.jpj.jpg" alt="Profile">
+                <h1>RAVOSON Joseph Fanirisoa  </h1>
+                <p>Developpeur</p>
+        
+                <h3>Contact</h3>
+                <p>📞0386765048</p>
+                <p>📧 RahKanté6@gmail.com</p>
+                <p>📍Alasora Antananarivo</p>
+        
+                <h3>Experience</h3>
+                <p>✔informatique bureautique</p>
+                <p>✔ html et css</p>
+                <h3>Langue</h3>
+                <p>✔malagasy:courament</p>
+                <p>✔Francais:moyenne</p>
+                <P>✔Anglais :moyenne</P>
+            </div>
+    </div>
+</div>
+<footer>
+    <p>&copy; 2026 Elite Barbershop - Ny volo dia anisan'ny manova ny hatsarantarehy</p>
+</footer>
+</body>
+    </html>
